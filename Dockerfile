@@ -95,6 +95,7 @@ RUN apt-get update && apt-get install -y \
   libpcre2-dev \
   libspeexdsp-dev \
   libsqlite3-dev \
+  libsrtp2-dev \
   libtool \
   libtool-bin \
   make \
