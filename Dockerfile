@@ -85,6 +85,7 @@ RUN apt-get update \
     libspeexdsp-dev \
     libsctp-dev \
     libsqlite3-dev \
+    libsrtp2-dev \
     libssl-dev \
     libtiff-dev \
     systemd-dev \
